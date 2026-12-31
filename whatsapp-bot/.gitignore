@@ -1,0 +1,6 @@
+.env
+auth_session/
+data/
+node_modules/
+.npm-cache/
+npm-debug.log*

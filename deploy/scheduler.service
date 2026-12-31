@@ -1,0 +1,16 @@
+[Unit]
+Description=Kantin Nav Laravel scheduler
+After=mysql.service network-online.target
+
+[Service]
+Type=oneshot
+User=www-data
+Group=www-data
+WorkingDirectory=/srv/kantin-nav
+ExecStart=/usr/bin/php8.4 artisan schedule:run --no-interaction
+PrivateTmp=yes
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict
+ReadWritePaths=/srv/kantin-nav/storage
+TimeoutStartSec=12min

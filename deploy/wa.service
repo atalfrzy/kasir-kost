@@ -1,0 +1,25 @@
+[Unit]
+Description=Kantin Nav WhatsApp
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=300
+StartLimitBurst=10
+
+[Service]
+User=kantinbot
+Group=kantinbot
+WorkingDirectory=/srv/kantin-nav/whatsapp-bot
+ExecStart=/usr/bin/node src/index.js
+Restart=always
+RestartSec=10
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+ReadWritePaths=/var/lib/kantin-bot
+StandardOutput=null
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

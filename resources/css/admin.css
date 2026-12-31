@@ -1,0 +1,205 @@
+@import '@fontsource-variable/plus-jakarta-sans/index.css';
+@import '@fontsource-variable/fraunces/index.css';
+
+.owner {
+    --ink:#362735;
+    --wine:#673b58;
+    --nav-green:var(--wine);
+    --nav-ink:var(--ink);
+    --nav-cream:#faf8f5;
+    --nav-accent:#b55c3c;
+    --line:#eae4e1;
+    --muted:#796f77;
+    --bs-secondary-color:var(--muted);
+    --bs-border-color:var(--line);
+    --rail:224px;
+    --space:20px;
+    --display:'Fraunces Variable', Georgia, serif;
+    color:var(--ink);
+    background:var(--nav-cream);
+    font:500 14px/1.5 'Plus Jakarta Sans Variable',system-ui,sans-serif;
+    font-variant-numeric:tabular-nums;
+}
+.owner :focus-visible {outline:3px solid #cc854d; outline-offset:3px}
+.owner h1,.owner-logo {font-family:var(--display); letter-spacing:-.04em; font-weight:650}
+.owner-nav.offcanvas-lg {--bs-offcanvas-width:264px; color:var(--ink)}
+.owner-menu {background:#fffefc; height:100%; padding:30px 17px 20px; overflow:auto; display:flex; flex-direction:column; border-right:1px solid var(--line)}
+.owner-logo {display:flex; align-items:center; gap:9px; padding-left:6px; font-size:23px; color:#462a40}
+.nav-group {margin:35px 14px 11px; color:#887a80; font-size:10px; font-weight:800; letter-spacing:.13em; text-transform:uppercase}
+.owner-link,.account {display:flex; align-items:center; gap:13px; font-size:13px; font-weight:600}
+.owner-link {padding:11px 14px; border-radius:11px; color:#675c65; margin:4px 0; transition:background-color .15s}
+.owner-link i,.plain-button {font-size:17px; line-height:1.4}
+.owner-link:hover,.plain-button:hover {background:#faf3f0; color:var(--wine)}
+.owner-link[aria-current] {background:#f3e8ed; color:var(--wine); font-weight:800}
+.owner-link[aria-current]::after {content:''; width:6px; height:6px; background:var(--wine); border-radius:50%; margin-left:auto}
+.owner-menu nav {padding-bottom:32px}
+.account {margin-top:auto; padding:19px 4px 0; border-top:1px solid var(--line); gap:9px}
+.initial {display:grid; place-items:center; border-radius:50%; background:#f6ded1; color:#873e27; flex:none; width:36px; height:36px; font-weight:750; font-size:14px}
+.account form {margin-left:auto}
+.plain-button {border:0; border-radius:7px; padding:6px; color:inherit; background:none}
+.owner-main {padding:28px clamp(22px,2.6vw,46px) 40px; max-width:1620px; margin-inline:auto}
+.owner-heading {display:flex; gap:18px; align-items:center; margin-bottom:25px}
+.owner-heading h1 {font-size:34px; margin:0; line-height:1.15}
+.owner-heading>div {margin-right:auto}
+.owner-date,.panel small,.account small {display:block; color:var(--muted); font-size:12px; margin-top:4px; font-weight:500}
+.open-shop,.period-picker,.period-picker a {display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700}
+.period-picker {background:#eeeae7; padding:4px; border-radius:12px; gap:2px}
+.period-picker a {padding:8px 14px; border-radius:9px; color:#71666b}
+.period-picker a:hover {color:var(--wine)}
+.period-picker [aria-current] {background:white; color:var(--wine); box-shadow:0 1px 4px #502c361c}
+.open-shop,.owner .btn-nav {gap:9px; background:var(--wine); color:white; border-radius:11px; min-height:42px; padding:10px 16px}
+.open-shop:hover,.owner .btn-nav:hover {background:#4d2a41}
+.open-shop i:first-child {font-size:16px}
+.metrics,.dashboard-grid {display:grid; gap:var(--space)}
+.metrics {grid-template-columns:repeat(4,minmax(0,1fr))}
+.metric {position:relative; isolation:isolate; overflow:hidden; display:flex; flex-direction:column; justify-content:center; gap:10px; min-height:122px; padding:22px 20px; border-radius:18px; color:#47313b}
+.metric-dompet {background:#693d5c; color:#fff9f2}
+.metric-koin {background:#faeac8}
+.metric-struk {background:#ebe5f6}
+.metric-tas {background:#fae0d6}
+.metric span {font-size:13px; font-weight:650}
+.metric strong {font-size:clamp(22px,1.9vw,34px); font-weight:800; letter-spacing:-.045em; line-height:1.25; overflow-wrap:anywhere}
+.metric strong.long-amount {font-size:clamp(17px,1.4vw,22px)}
+.metric img {position:absolute; z-index:-1; right:5%; width:29%; height:auto; transform:rotate(0); transition:transform .25s}
+.metric:hover img {transform:translateY(-3px) rotate(4deg)}
+.metric:has(.long-amount) img {width:42px; top:7px}
+.dashboard-grid {grid-template-columns:minmax(0,1.75fr) minmax(315px,1fr); margin-top:var(--space); align-items:start}
+.panel,.owner .table-card,.owner .soft-card {background:white; border:1px solid var(--line); border-radius:18px; box-shadow:0 3px 8px #55334c04; min-width:0}
+.panel {padding:22px 23px}
+.panel-head {display:flex; justify-content:space-between; gap:10px; align-items:center}
+.panel h2 {margin:0; font-weight:800; font-size:17px; letter-spacing:-.035em}
+.panel-head a,.inventory>a {font-size:12px; color:var(--wine); font-weight:750; white-space:nowrap}
+.panel-head a:hover,.buyer-detail:hover {text-decoration:underline}
+.panel-head a i {margin-left:4px}
+.chart-panel,.ranking {min-height:312px; align-self:stretch; display:flex; flex-direction:column}
+.legend {display:flex; gap:15px; font-size:12px; font-weight:600; color:#675d65}
+.legend span {display:flex; gap:6px; align-items:center}
+.legend span:before {content:''; width:10px; height:10px; border-radius:3px; background:#784668}
+.legend span+span:before {background:#f2a16f}
+.plot {position:relative; display:flex; margin:32px 0 30px 51px; min-height:160px; flex:1; font-size:11px; color:var(--muted)}
+.grid-line {position:absolute; width:100%; border-top:1px dashed #e8e1e5}
+.grid-line span {position:absolute; right:calc(100% + 9px); transform:translateY(-55%); white-space:nowrap}
+.plot-pair {flex:1; display:flex; justify-content:center; position:relative; border-radius:6px}
+.plot-pair:hover,.plot-pair:focus {background:#f4eeee80; z-index:2}
+.plot-day {position:absolute; top:calc(100% + 12px); white-space:nowrap}
+.bar {position:absolute; width:min(17px,32%); border-radius:5px 5px 0 0}
+.revenue {background:#784668; right:52%}
+.profit {background:#f2a16f; left:52%}
+.loss {border-radius:0 0 5px 5px}
+.plot-tip {display:none; position:absolute; padding:9px 13px; color:white; background:#3e2a3b; border-radius:10px; top:4px; white-space:nowrap; line-height:1.8; pointer-events:none}
+.plot-pair:hover .plot-tip,.plot-pair:focus .plot-tip {display:block}
+.plot-pair:last-child .plot-tip {right:0}
+.plot-pair:has(+ .plot-pair:last-child) .plot-tip {right:0}
+.empty-panel {display:flex; flex-direction:column; gap:10px; justify-content:center; align-items:center; flex:1; color:var(--muted); font-size:13px; text-align:center}
+.empty-panel i {font-size:30px}
+.trophy {color:#a15e24; font-size:19px; background:#fff3d9; border-radius:11px; width:37px; height:37px; display:grid; place-items:center}
+.ranking-list,.inventory ul {list-style:none; padding:0; margin:14px 0 0; font-size:13px}
+.ranking-list {flex:1; display:flex; flex-direction:column}
+.ranking-list li:not(.empty-panel),.inventory li {display:flex; align-items:center; gap:12px; padding:11px 0; min-height:68px}
+.ranking-list li+li,.inventory li+li {border-top:1px solid #f2eeee}
+.ranking-list img {object-fit:cover; border-radius:10px}
+.ranking-list strong {overflow-wrap:anywhere}
+.rank {font:600 17px var(--display); color:#a59498; text-align:center; width:14px}
+.units {margin-left:auto; white-space:nowrap; font-weight:800}
+.units small {display:inline}
+.latest {padding:0; overflow:hidden}
+.latest .panel-head {padding:22px 23px 17px}
+.owner .table {--bs-table-color:var(--ink); --bs-table-border-color:#f1eeec; font-size:13px}
+.owner .table thead th {background:#fbf9f7; color:#7d7079; text-transform:none; font-weight:650; letter-spacing:0; font-size:12px; padding-block:11px; border-bottom-color:var(--line)}
+.latest td,.latest th {white-space:nowrap; padding:14px 10px}
+.latest tr>*:first-child {padding-left:23px}
+.latest tr>*:last-child {padding-right:20px}
+.latest td small {font-size:10px; margin-top:2px}
+.latest tbody tr:last-child td {border:0}
+.buyer-detail,.stock-ok {display:flex; align-items:center; gap:10px}
+.buyer-detail strong {display:block; max-width:19ch; white-space:normal; overflow-wrap:anywhere}
+.buyer-detail .initial {background:#f1e8f0; color:var(--wine)}
+.stock-ok {margin-top:20px; padding:16px; background:#faf4ee; border-radius:13px; font-size:13px; gap:15px}
+.stock-ok>i {font-size:29px; color:#af5e39}
+.inventory li {min-height:40px; justify-content:space-between}
+.owner .text-bg-success,.owner .kpi-icon {background:#f1e8f0!important; color:var(--wine)!important}
+.owner .text-success {color:var(--wine)!important}
+.owner .text-bg-warning {background:#ffedcc!important; color:#884e0f!important}
+.owner .text-bg-danger {background:#fae0dd!important; color:#a83931!important}
+.owner .form-control:focus,.owner .form-select:focus {border-color:#bd94ae; box-shadow:0 0 0 3px #673b5814}
+.owner .form-check-input:checked,.owner .active>.page-link {background-color:var(--wine); border-color:var(--wine); color:white}
+.owner .pagination {--bs-pagination-color:var(--wine); --bs-pagination-hover-color:var(--wine)}
+.owner .auth-page {background:#faf5f0}
+.owner .brand-mark {background:var(--wine); color:white}
+@media(min-width:992px) {
+    .owner {padding-left:var(--rail)}
+    .owner-nav.offcanvas-lg {position:fixed; inset:0 auto 0 0; width:var(--rail)}
+}
+@media(max-width:1199px) {
+    .owner {--rail:192px; --space:14px}
+    .owner-menu {padding-inline:10px}
+    .owner-logo {font-size:21px}
+    .owner-link {gap:10px; padding-inline:11px}
+    .metric {padding:16px}
+    .metric img {width:26%}
+    .metric strong {font-size:21px}
+    .panel:not(.latest) {padding:18px}
+    .dashboard-grid {grid-template-columns:minmax(0,1.6fr) minmax(288px,1fr)}
+    .latest td,.latest th {padding-inline:7px; font-size:12px}
+    .latest tr>*:first-child {padding-left:15px}
+    .latest tr>*:last-child {padding-right:14px}
+}
+@media(max-width:991.98px) {
+    .owner-heading {gap:12px}
+    .owner-heading button {font-size:24px}
+    .owner-heading h1 {font-size:28px}
+    .owner-main {padding:20px}
+    .owner-menu {padding-inline:18px}
+}
+@media(max-width:767.98px) {
+    .owner-main {padding:18px 15px 28px}
+    .owner-heading {flex-wrap:wrap; margin-bottom:16px; gap:10px}
+    .owner-heading button {padding:3px}
+    .owner-heading>div {min-width:0; flex:1}
+    .owner-heading h1 {font-size:24px; overflow-wrap:anywhere}
+    .owner-date {font-size:11px}
+    .period-picker {order:3; width:100%; margin-top:8px}
+    .period-picker a {flex:1; padding:8px 4px}
+    .open-shop {font-size:12px; padding:8px 11px; gap:6px}
+    .open-shop i:last-child {display:none}
+    .metrics {grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px}
+    .metric {min-height:104px; padding:14px; gap:15px; border-radius:15px}
+    .metric span {font-size:12px}
+    .metric img,.metric:has(.long-amount) img {width:36px; top:10px; right:8px}
+    .metric strong {font-size:21px}
+    .metric strong.long-amount {font-size:16px}
+    .dashboard-grid {grid-template-columns:minmax(0,1fr)}
+    .panel h2 {font-size:16px}
+    .chart-panel,.ranking {min-height:0}
+    .chart-panel .panel-head {flex-wrap:wrap}
+    .legend {font-size:11px; gap:9px}
+    .plot {font-size:10px; margin-left:40px; margin-bottom:26px; min-height:140px}
+    .plot-tip {font-size:10px}
+    .plot-pair:has(+ .plot-pair + .plot-pair:last-child) .plot-tip {right:-15px}
+    .bar {border-radius:3px 3px 0 0}
+    .empty-panel {padding:28px 0}
+    .latest .panel-head {padding:18px}
+    .latest tr>*:nth-child(3) {display:none}
+    .latest tr>*:first-child {white-space:normal}
+    .buyer-detail .initial {display:none}
+    .latest td,.latest th {padding-inline:4px; font-size:11px}
+    .latest td small {font-size:9px}
+}
+@media(max-width:374px) {
+    .metric {padding-inline:10px}
+    .metric img,.metric:has(.long-amount) img {width:29px; top:12px}
+    .metric span {font-size:11px}
+    .owner-date {font-size:10px}
+    .owner-heading h1 {font-size:21px}
+    .owner-heading {gap:5px}
+    .open-shop {font-size:11px; padding:7px}
+    .plot {font-size:9px}
+    .latest tr>*:nth-child(2) {display:none}
+}
+@media(prefers-reduced-motion:reduce) {
+    .owner * {transition:none!important; animation:none!important}
+}
+@media print {
+    .owner {padding:0}
+    .owner-heading,.owner-nav {display:none!important}
+}
