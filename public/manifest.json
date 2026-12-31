@@ -1,0 +1,24 @@
+{
+    "name": "Kantin Nav — Kasir Digital Kantin",
+    "short_name": "Kantin Nav",
+    "description": "Kasir digital kantin: produk, stok, transaksi, laporan, dan notifikasi WhatsApp dalam satu aplikasi.",
+    "lang": "id",
+    "id": "/",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#ffedda",
+    "theme_color": "#492d43",
+    "icons": [
+        { "src": "/images/pwa/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+        { "src": "/images/pwa/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+        { "src": "/images/pwa/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+        { "src": "/images/pwa/apple-touch-icon.png", "sizes": "192x192", "type": "image/png", "purpose": "any" }
+    ],
+    "shortcuts": [
+        { "name": "Kasir", "url": "/" },
+        { "name": "Dashboard admin", "url": "/admin/dashboard" },
+        { "name": "Riwayat transaksi", "url": "/admin/transactions" },
+        { "name": "Laporan", "url": "/admin/reports" }
+    ]
+}

@@ -36,8 +36,13 @@ class AdminDashboardController extends Controller
             ->orderBy('product_name')->limit(3)->get();
 
         // Aggregate in SQL so a busy day doesn't load every transaction into memory.
-        $bucket = $period !== 'today' ? 'DATE(created_at)' : (DB::getDriverName() === 'sqlite'
-            ? "CAST(strftime('%H', created_at) AS INTEGER)" : 'HOUR(created_at)');
+        // HOUR() hanya ada di MySQL; PostgreSQL pakai EXTRACT, SQLite pakai strftime.
+        $bucket = match (true) {
+            $period !== 'today' => 'DATE(created_at)',
+            DB::getDriverName() === 'sqlite' => "CAST(strftime('%H', created_at) AS INTEGER)",
+            DB::getDriverName() === 'pgsql' => 'EXTRACT(HOUR FROM created_at)',
+            default => 'HOUR(created_at)',
+        };
         $totals = $sales->selectRaw("$bucket AS slot, SUM(total) AS revenue, SUM(profit) AS profit")
             ->groupByRaw($bucket)->toBase()->get()->keyBy('slot');
         $chart = collect();

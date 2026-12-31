@@ -12,6 +12,9 @@
             ['reports', 'bar-chart-line', 'Laporan'],
             ['whatsapp', 'whatsapp', 'WhatsApp'],
         ],
+        'Akun' => [
+            ['settings', 'gear-wide', 'Pengaturan'],
+        ],
     ];
 @endphp
 <aside class="owner-nav offcanvas-lg offcanvas-start" id="ownerNav" tabindex="-1" aria-label="Menu pemilik">

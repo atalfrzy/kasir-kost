@@ -1,6 +1,6 @@
 @extends('layouts.app')
 @section('content')
-<main class="buyer-shell" id="buyerApp" data-store-url="{{ route('transactions.store') }}"><nav class="buyer-nav"><div class="container d-flex align-items-center justify-content-between"><a href="{{ route('home') }}" class="d-flex align-items-center gap-2"><span class="brand-mark"><i class="bi bi-shop"></i></span><span><b>Kantin Nav</b><small class="d-block text-secondary">Ambil, Bayar, Nikmati.</small></span></a><a href="{{ route('admin.login') }}" class="small text-secondary"><i class="bi bi-shield-lock me-1"></i>Masuk pemilik</a></div></nav>
+<main class="buyer-shell" id="buyerApp" data-store-url="{{ route('transactions.store') }}"><nav class="buyer-nav"><div class="container d-flex align-items-center justify-content-between"><a href="{{ route('home') }}" class="d-flex align-items-center gap-2"><span class="brand-mark"><i class="bi bi-shop"></i></span><span><b>Kantin Nav</b><small class="d-block text-secondary">Ambil, Bayar, Nikmati.</small></span></a></div></nav>
 <section class="container pb-5 pt-2">
     <h1 class="visually-hidden">Katalog Kantin Nav</h1>
     <div class="row g-4">
